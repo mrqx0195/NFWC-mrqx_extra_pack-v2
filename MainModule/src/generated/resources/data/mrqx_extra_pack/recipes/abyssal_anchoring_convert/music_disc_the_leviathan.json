@@ -1,0 +1,7 @@
+{
+  "type": "mrqx_extra_pack:abyssal_anchoring_convert",
+  "ingredient": {
+    "tag": "minecraft:music_discs"
+  },
+  "result": "cataclysm:music_disc_the_leviathan"
+}

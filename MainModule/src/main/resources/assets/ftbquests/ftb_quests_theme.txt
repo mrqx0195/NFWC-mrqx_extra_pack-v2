@@ -1,0 +1,3 @@
+# *未知频道*
+[748A47EBDB1FB3DE]
+background: mrqx_extra_pack:textures/quest/intro_background.png; color=rgb(0, 0, 0); tile_size=64

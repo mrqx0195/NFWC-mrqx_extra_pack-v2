@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "vertical_direction=down": {
+      "model": "mrqx_extra_pack:block/abyssal_anchoring_spike_down"
+    },
+    "vertical_direction=up": {
+      "model": "mrqx_extra_pack:block/abyssal_anchoring_spike_up"
+    }
+  }
+}

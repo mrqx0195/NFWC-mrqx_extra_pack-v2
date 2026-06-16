@@ -1,0 +1,24 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "amount": 250,
+      "fluid": "create:potion",
+      "nbt": {
+        "Bottle": "REGULAR",
+        "Potion": "irons_spellbooks:instant_mana_two"
+      }
+    },
+    {
+      "amount": 250,
+      "fluid": "irons_spellbooks:common_ink",
+      "nbt": {}
+    }
+  ],
+  "results": [
+    {
+      "amount": 250,
+      "fluid": "irons_spellbooks:uncommon_ink"
+    }
+  ]
+}

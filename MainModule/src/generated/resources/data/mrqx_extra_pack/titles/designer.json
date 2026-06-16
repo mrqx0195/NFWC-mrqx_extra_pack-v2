@@ -1,0 +1,9 @@
+{
+  "type": "advancement",
+  "defaultDisplay": "titles.mrqx_extra_pack.designer.defaultDisplay",
+  "flavorText": "titles.mrqx_extra_pack.designer.flavorText",
+  "id": "mrqx_extra_pack:designer",
+  "isPrefix": true,
+  "rarity": "mrqx_extra_pack_designer",
+  "variantDisplay": "titles.mrqx_extra_pack.designer.variantDisplay"
+}

@@ -1,0 +1,6 @@
+{
+  "effects": "thorns",
+  "exhaustion": 40.0,
+  "message_id": "mrqx_extra_pack.nethersea_brand_thorns",
+  "scaling": "always"
+}

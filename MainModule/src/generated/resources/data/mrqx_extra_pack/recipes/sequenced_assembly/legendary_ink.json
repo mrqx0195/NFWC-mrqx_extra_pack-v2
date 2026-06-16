@@ -1,0 +1,87 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "irons_spellbooks:epic_ink"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 0.3,
+      "item": "irons_spellbooks:legendary_ink"
+    },
+    {
+      "chance": 0.25,
+      "item": "irons_spellbooks:epic_ink"
+    },
+    {
+      "chance": 0.2,
+      "item": "irons_spellbooks:rare_ink"
+    },
+    {
+      "chance": 0.15,
+      "item": "irons_spellbooks:uncommon_ink"
+    },
+    {
+      "chance": 0.1,
+      "item": "irons_spellbooks:common_ink"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "mrqx_extra_pack:incomplete_legendary_ink"
+        },
+        {
+          "amount": 125,
+          "fluid": "create:potion",
+          "nbt": {
+            "Bottle": "LINGERING",
+            "Potion": "irons_spellbooks:instant_mana_four"
+          }
+        }
+      ],
+      "results": [
+        {
+          "item": "mrqx_extra_pack:incomplete_legendary_ink"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "mrqx_extra_pack:incomplete_legendary_ink"
+        },
+        {
+          "item": "biomancy:unstable_compound"
+        }
+      ],
+      "results": [
+        {
+          "item": "mrqx_extra_pack:incomplete_legendary_ink"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "mrqx_extra_pack:incomplete_legendary_ink"
+        },
+        {
+          "item": "ars_nouveau:manipulation_essence"
+        }
+      ],
+      "results": [
+        {
+          "item": "mrqx_extra_pack:incomplete_legendary_ink"
+        }
+      ]
+    }
+  ],
+  "transitionalItem": {
+    "item": "mrqx_extra_pack:incomplete_legendary_ink"
+  }
+}

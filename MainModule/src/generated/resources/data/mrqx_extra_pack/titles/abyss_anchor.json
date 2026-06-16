@@ -1,0 +1,9 @@
+{
+  "type": "advancement",
+  "defaultDisplay": "titles.mrqx_extra_pack.abyss_anchor.defaultDisplay",
+  "flavorText": "titles.mrqx_extra_pack.abyss_anchor.flavorText",
+  "id": "mrqx_extra_pack:abyss_anchor",
+  "isPrefix": true,
+  "rarity": "uncommon",
+  "variantDisplay": "titles.mrqx_extra_pack.abyss_anchor.variantDisplay"
+}

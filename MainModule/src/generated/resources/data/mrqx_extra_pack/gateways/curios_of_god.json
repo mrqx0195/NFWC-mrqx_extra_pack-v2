@@ -1,0 +1,187 @@
+{
+  "boss_event": {
+    "fog": true,
+    "mode": "boss_bar"
+  },
+  "color": "#9400D3",
+  "failures": [
+    {
+      "type": "gateways:explosion",
+      "block_damage": true,
+      "fire": true,
+      "strength": 4.0
+    }
+  ],
+  "rewards": [
+    {
+      "type": "gateways:command",
+      "command": "/curios add curio <summoner> 1",
+      "desc": "mrqx_extra_pack.reward.curios_curio"
+    },
+    {
+      "type": "gateways:experience",
+      "experience": 1000,
+      "orb_size": 1000
+    }
+  ],
+  "rules": {
+    "allow_dim_change": false,
+    "allow_discarding": true,
+    "default_drop_chance": 0.0,
+    "fail_on_out_of_bounds": false,
+    "follow_range_boost": 32.0,
+    "leash_range": 64.0,
+    "player_damage_only": false,
+    "remove_mobs_on_failure": true,
+    "spacing": 0.0,
+    "spawn_range": 5.0
+  },
+  "size": "large",
+  "spawn_algorithm": "gateways:open_field",
+  "waves": [
+    {
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 1,
+          "desc": "entity.minecraft.giant",
+          "entity": "minecraft:giant",
+          "finalize_spawn": true,
+          "modifiers": [],
+          "nbt": {
+            "id": "minecraft:giant"
+          }
+        }
+      ],
+      "max_wave_time": 400,
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "multiply_base",
+          "value": 15.0
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "irons_spellbooks:spell_resist",
+          "operation": "addition",
+          "value": 5.0
+        }
+      ],
+      "rewards": [],
+      "setup_time": 200
+    },
+    {
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 1,
+          "desc": "entity.minecraft.giant",
+          "entity": "minecraft:giant",
+          "finalize_spawn": true,
+          "modifiers": [],
+          "nbt": {
+            "id": "minecraft:giant"
+          }
+        }
+      ],
+      "max_wave_time": 400,
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "multiply_base",
+          "value": 15.0
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.armor",
+          "operation": "addition",
+          "value": 150.0
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.armor_toughness",
+          "operation": "addition",
+          "value": 50.0
+        }
+      ],
+      "rewards": [],
+      "setup_time": 200
+    },
+    {
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 1,
+          "desc": "entity.minecraft.giant",
+          "entity": "minecraft:giant",
+          "finalize_spawn": true,
+          "modifiers": [],
+          "nbt": {
+            "ActiveEffects": [
+              {
+                "Amplifier": 2,
+                "Duration": 1600,
+                "ShowParticles": 0,
+                "forge:id": "minecraft:instant_health"
+              }
+            ],
+            "id": "minecraft:giant"
+          }
+        }
+      ],
+      "max_wave_time": 400,
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "multiply_base",
+          "value": 9.0
+        }
+      ],
+      "rewards": [],
+      "setup_time": 200
+    },
+    {
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 1,
+          "desc": "entity.minecraft.giant",
+          "entity": "minecraft:giant",
+          "finalize_spawn": true,
+          "modifiers": [],
+          "nbt": {
+            "ActiveEffects": [
+              {
+                "Amplifier": 8,
+                "Duration": 72000,
+                "ShowParticles": 0,
+                "forge:id": "irons_spellbooks:oakskin"
+              },
+              {
+                "Amplifier": 3,
+                "Duration": 72000,
+                "ShowParticles": 0,
+                "forge:id": "minecraft:resistance"
+              }
+            ],
+            "id": "minecraft:giant"
+          }
+        }
+      ],
+      "max_wave_time": 400,
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "multiply_base",
+          "value": 9.0
+        }
+      ],
+      "rewards": [],
+      "setup_time": 200
+    }
+  ]
+}

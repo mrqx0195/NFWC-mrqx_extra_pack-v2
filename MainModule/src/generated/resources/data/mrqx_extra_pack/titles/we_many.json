@@ -1,0 +1,9 @@
+{
+  "type": "advancement",
+  "defaultDisplay": "titles.mrqx_extra_pack.we_many.defaultDisplay",
+  "flavorText": "titles.mrqx_extra_pack.we_many.flavorText",
+  "id": "mrqx_extra_pack:we_many",
+  "isPrefix": true,
+  "rarity": "mrqx_extra_pack_we_many",
+  "variantDisplay": "titles.mrqx_extra_pack.we_many.variantDisplay"
+}

@@ -1,0 +1,69 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "tag": "kubejs:liver"
+  },
+  "loops": 2,
+  "results": [
+    {
+      "chance": 0.5,
+      "item": "mrqx_extra_pack:liver_paper"
+    },
+    {
+      "chance": 0.5,
+      "item": "minecraft:paper"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "mrqx_extra_pack:incomplete_liver_paper"
+        },
+        {
+          "item": "minecraft:paper"
+        }
+      ],
+      "results": [
+        {
+          "item": "mrqx_extra_pack:incomplete_liver_paper"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "mrqx_extra_pack:incomplete_liver_paper"
+        },
+        {
+          "amount": 125,
+          "fluid": "irons_spellbooks:blood",
+          "nbt": {}
+        }
+      ],
+      "results": [
+        {
+          "item": "mrqx_extra_pack:incomplete_liver_paper"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "mrqx_extra_pack:incomplete_liver_paper"
+        }
+      ],
+      "results": [
+        {
+          "item": "mrqx_extra_pack:incomplete_liver_paper"
+        }
+      ]
+    }
+  ],
+  "transitionalItem": {
+    "item": "mrqx_extra_pack:incomplete_liver_paper"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "bakery:jar"
+    },
+    {
+      "item": "biomancy:healing_additive"
+    },
+    {
+      "item": "biomancy:healing_additive"
+    }
+  ],
+  "result": {
+    "item": "kubejs:organ_purification_tank"
+  }
+}

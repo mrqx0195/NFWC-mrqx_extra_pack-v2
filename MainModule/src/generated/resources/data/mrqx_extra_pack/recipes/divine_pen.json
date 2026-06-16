@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "mrqx_extra_pack:divine_pen"
+    }
+  ],
+  "result": {
+    "item": "mrqx_extra_pack:divine_pen"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "values": [
+    "kubejs:simple_culture_medium",
+    "kubejs:culture_medium",
+    "kubejs:mutation_culture_medium",
+    "kubejs:mixed_culture_medium",
+    "kubejs:proliferation_culture_medium"
+  ]
+}

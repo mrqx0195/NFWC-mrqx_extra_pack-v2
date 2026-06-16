@@ -1,0 +1,42 @@
+plugins {
+    id 'net.neoforged.moddev.legacyforge' version '2.0.91' apply false
+}
+
+repositories.clear()
+repositories {
+    // Mirror Maven
+    maven {
+        url = "https://neoforged.forgecdn.net/releases"
+    }
+    maven {
+        url = "https://neoforged.forgecdn.net/mojang-meta"
+    }
+
+    maven {
+        url = "https://maven.minecraftforge.net/"
+    }
+    maven {
+        url = "https://libraries.minecraft.net/"
+    }
+
+    mavenLocal()
+
+    maven {
+        url = "https://api.modrinth.com/maven"
+        content {
+            includeGroup "maven.modrinth"
+        }
+    }
+    maven {
+        name = "ModMaven"
+        url = "https://modmaven.dev"
+    }
+
+    flatDir {
+        dir 'libs'
+        dir 'libs/blade_heart'
+        dir 'libs_clientOnly'
+        dir 'libs_runtimeOnly'
+        dir 'libs_compileOnly'
+    }
+}

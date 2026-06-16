@@ -1,0 +1,18 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "exposure:black_and_white_film"
+    },
+    {
+      "amount": 100,
+      "fluid": "mrqx_extra_pack:iridescence",
+      "nbt": {}
+    }
+  ],
+  "results": [
+    {
+      "item": "exposure:color_film"
+    }
+  ]
+}

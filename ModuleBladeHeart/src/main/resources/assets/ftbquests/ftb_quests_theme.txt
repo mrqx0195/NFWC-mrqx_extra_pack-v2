@@ -1,0 +1,3 @@
+# 认知：拔刀
+[5C1E2A349B7A46BB]
+background: mrqx_blade_heart:textures/quest/slashblade_background.png; color=rgb(0, 0, 0); tile_size=64

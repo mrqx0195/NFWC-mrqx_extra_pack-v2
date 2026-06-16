@@ -1,0 +1,24 @@
+{
+  "type": "createdieselgenerators:compression_molding",
+  "ingredients": [
+    {
+      "item": "minecraft:map"
+    },
+    {
+      "item": "supplementaries:antique_ink"
+    },
+    {
+      "amount": 1000,
+      "fluid": "irons_spellbooks:rare_ink",
+      "nbt": {}
+    }
+  ],
+  "mold": "createdieselgenerators:lines",
+  "heatRequirement": "heated",
+  "results": [
+    {
+      "item": "irons_spellbooks:furled_map_citadel",
+      "count": 1
+    }
+  ]
+}

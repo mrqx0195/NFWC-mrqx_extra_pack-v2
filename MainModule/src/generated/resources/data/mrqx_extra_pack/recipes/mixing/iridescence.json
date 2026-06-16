@@ -1,0 +1,38 @@
+{
+  "type": "create:mixing",
+  "heatRequirement": "superheated",
+  "ingredients": [
+    {
+      "item": "irons_spellbooks:divine_soulshard"
+    },
+    {
+      "item": "irons_spellbooks:common_ink"
+    },
+    {
+      "item": "irons_spellbooks:uncommon_ink"
+    },
+    {
+      "item": "irons_spellbooks:rare_ink"
+    },
+    {
+      "item": "irons_spellbooks:epic_ink"
+    },
+    {
+      "item": "irons_spellbooks:legendary_ink"
+    },
+    {
+      "amount": 250,
+      "fluid": "irons_spellbooks:blood",
+      "nbt": {}
+    }
+  ],
+  "results": [
+    {
+      "item": "irons_spellbooks:divine_soulshard"
+    },
+    {
+      "amount": 100,
+      "fluid": "mrqx_extra_pack:iridescence"
+    }
+  ]
+}

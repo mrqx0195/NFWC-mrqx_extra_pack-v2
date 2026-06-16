@@ -1,0 +1,9 @@
+{
+  "type": "advancement",
+  "defaultDisplay": "titles.mrqx_extra_pack.seaborn.defaultDisplay",
+  "flavorText": "titles.mrqx_extra_pack.seaborn.flavorText",
+  "id": "mrqx_extra_pack:seaborn",
+  "isPrefix": true,
+  "rarity": "epic",
+  "variantDisplay": "titles.mrqx_extra_pack.seaborn.variantDisplay"
+}

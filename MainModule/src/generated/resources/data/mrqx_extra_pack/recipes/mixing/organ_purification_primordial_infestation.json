@@ -1,0 +1,26 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "tag": "kubejs:organ"
+    },
+    {
+      "amount": 250,
+      "fluid": "create:potion",
+      "nbt": {
+        "Bottle": "REGULAR",
+        "Potion": "biomancy:primordial_infestation"
+      }
+    }
+  ],
+  "results": [
+    {
+      "item": "kubejs:heart",
+      "nbt": {
+        "display": {
+          "Name": "{\"italic\":true,\"color\":\"gray\",\"translate\":\"mrqx_extra_pack.recipe.organ_purification\"}"
+        }
+      }
+    }
+  ]
+}

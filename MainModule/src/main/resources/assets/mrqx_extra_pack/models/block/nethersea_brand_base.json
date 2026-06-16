@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/sculk_vein",
+  "textures": {
+    "particle": "mrqx_extra_pack:block/nethersea_brands/nethersea_brand_0",
+    "sculk_vein": "mrqx_extra_pack:block/nethersea_brands/nethersea_brand_0"
+  }
+}

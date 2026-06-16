@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "mrqx_extra_pack:quill_pen"
+    },
+    "B": {
+      "item": "irons_spellbooks:divine_soulshard"
+    },
+    "C": {
+      "item": "irons_spellbooks:common_ink"
+    },
+    "E": {
+      "item": "irons_spellbooks:epic_ink"
+    },
+    "L": {
+      "item": "irons_spellbooks:legendary_ink"
+    },
+    "P": {
+      "item": "kubejs:player_27_injection"
+    },
+    "R": {
+      "item": "irons_spellbooks:rare_ink"
+    },
+    "U": {
+      "item": "irons_spellbooks:uncommon_ink"
+    }
+  },
+  "pattern": [
+    "CAU",
+    "RPE",
+    "LBL"
+  ],
+  "result": {
+    "item": "mrqx_extra_pack:designer_injection"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,17 @@
+{
+  "type": "create:emptying",
+  "ingredients": [
+    {
+      "item": "biomancy:healing_additive"
+    }
+  ],
+  "results": [
+    {
+      "item": "biomancy:vial"
+    },
+    {
+      "amount": 250,
+      "fluid": "mrqx_extra_pack:healing_additive"
+    }
+  ]
+}

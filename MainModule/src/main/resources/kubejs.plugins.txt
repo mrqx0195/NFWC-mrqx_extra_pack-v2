@@ -1,0 +1,1 @@
+net.mrqx.nfwc.mrqxextrapack.compat.kubejs.MrqxJsPlugin

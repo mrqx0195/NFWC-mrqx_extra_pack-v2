@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/carpet",
+  "textures": {
+    "wool": "mrqx_extra_pack:block/iridescent/wool/19"
+  }
+}

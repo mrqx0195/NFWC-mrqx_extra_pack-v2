@@ -1,0 +1,19 @@
+{
+  "type": "irons_spellbooks:alchemist_cauldron_brew",
+  "base_fluid": {
+    "Amount": 90,
+    "FluidName": "kubejs:molten_diamond_fluid"
+  },
+  "input": {
+    "item": "irons_spellbooks:uncommon_ink"
+  },
+  "byproduct": {
+    "item": "irons_spellbooks:rare_ink"
+  },
+  "results": [
+    {
+      "Amount": 90,
+      "FluidName": "minecraft:water"
+    }
+  ]
+}

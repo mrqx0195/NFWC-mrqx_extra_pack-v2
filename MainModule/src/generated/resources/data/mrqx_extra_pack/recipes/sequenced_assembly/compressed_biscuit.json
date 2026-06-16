@@ -1,0 +1,122 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "tag": "forge:flour"
+  },
+  "loops": 64,
+  "results": [
+    {
+      "chance": 0.9,
+      "item": "mrqx_extra_pack:compressed_biscuit"
+    },
+    {
+      "chance": 0.1,
+      "count": 0,
+      "item": "minecraft:air"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "mrqx_extra_pack:incomplete_compressed_biscuit"
+        },
+        {
+          "amount": 125,
+          "fluid": "create:chocolate",
+          "nbt": {}
+        }
+      ],
+      "results": [
+        {
+          "item": "mrqx_extra_pack:incomplete_compressed_biscuit"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "mrqx_extra_pack:incomplete_compressed_biscuit"
+        }
+      ],
+      "results": [
+        {
+          "item": "mrqx_extra_pack:incomplete_compressed_biscuit"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "mrqx_extra_pack:incomplete_compressed_biscuit"
+        }
+      ],
+      "results": [
+        {
+          "item": "mrqx_extra_pack:incomplete_compressed_biscuit"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "mrqx_extra_pack:incomplete_compressed_biscuit"
+        }
+      ],
+      "results": [
+        {
+          "item": "mrqx_extra_pack:incomplete_compressed_biscuit"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "mrqx_extra_pack:incomplete_compressed_biscuit"
+        }
+      ],
+      "results": [
+        {
+          "item": "mrqx_extra_pack:incomplete_compressed_biscuit"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "mrqx_extra_pack:incomplete_compressed_biscuit"
+        }
+      ],
+      "results": [
+        {
+          "item": "mrqx_extra_pack:incomplete_compressed_biscuit"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "mrqx_extra_pack:incomplete_compressed_biscuit"
+        },
+        {
+          "tag": "forge:flour"
+        }
+      ],
+      "results": [
+        {
+          "item": "mrqx_extra_pack:incomplete_compressed_biscuit"
+        }
+      ]
+    }
+  ],
+  "transitionalItem": {
+    "item": "mrqx_extra_pack:incomplete_compressed_biscuit"
+  }
+}

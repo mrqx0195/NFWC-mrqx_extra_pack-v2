@@ -1,0 +1,177 @@
+plugins {
+    id 'java'
+    id 'java-library'
+    id 'net.neoforged.moddev.legacyforge' version '2.0.91'
+}
+
+// 在进行 dataGen 之前设为 true
+// TODO: 得找点更优雅的方案
+def dataGen = false
+
+base {
+    archivesName = "${mod_file_name}-${minecraft_version}-${mod_version}"
+}
+
+repositories.clear()
+repositories {
+    // Mirror Maven
+    maven {
+        url = "https://neoforged.forgecdn.net/releases"
+    }
+    maven {
+        url = "https://neoforged.forgecdn.net/mojang-meta"
+    }
+
+    maven {
+        url = "https://maven.minecraftforge.net/"
+    }
+    maven {
+        url = "https://libraries.minecraft.net/"
+    }
+
+    mavenLocal()
+
+    maven {
+        url = "https://api.modrinth.com/maven"
+        content {
+            includeGroup "maven.modrinth"
+        }
+    }
+    maven {
+        name = "ModMaven"
+        url = "https://modmaven.dev"
+    }
+
+    flatDir {
+        dir '../libs'
+        dir '../libs_clientOnly'
+        dir '../libs_runtimeOnly'
+        dir '../libs_compileOnly'
+    }
+}
+
+legacyForge {
+    version = project.minecraft_version + '-' + project.forge_version
+
+    parchment {
+        mappingsVersion = project.parchment_mappings_version
+        minecraftVersion = project.parchment_minecraft_version
+    }
+
+    runs {
+        client {
+            client()
+            systemProperty 'forge.enabledGameTestNamespaces', project.mod_id
+        }
+
+        server {
+            server()
+            programArgument '--nogui'
+            systemProperty 'forge.enabledGameTestNamespaces', project.mod_id
+        }
+
+        gameTestServer {
+            type = "gameTestServer"
+            systemProperty 'forge.enabledGameTestNamespaces', project.mod_id
+        }
+
+        data {
+            data()
+            programArguments.addAll '--mod', project.mod_id, '--all', '--output', file('src/generated/resources/').getAbsolutePath(), '--existing', file('src/main/resources/').getAbsolutePath()
+        }
+
+        configureEach {
+            gameDirectory = project.file('../run')
+            systemProperty 'forge.logging.markers', 'REGISTRIES'
+            logLevel = org.slf4j.event.Level.DEBUG
+
+            systemProperty 'forge.logging.console.level', 'debug'
+            systemProperty 'mixin.debug.export', 'true'
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+dependencies {
+    for (extraModJar in fileTree(dir: '../libs', include: '*.jar')) {
+        def basename = extraModJar.name.substring(0, extraModJar.name.length() - ".jar".length())
+        modImplementation "libs:$basename:"
+    }
+    for (extraModJar in fileTree(dir: '../libs_runtimeOnly', include: '*.jar')) {
+        def basename = extraModJar.name.substring(0, extraModJar.name.length() - ".jar".length())
+        modRuntimeOnly "libs_runtimeOnly:$basename:"
+    }
+    for (extraModJar in fileTree(dir: '../libs_compileOnly', include: '*.jar')) {
+        def basename = extraModJar.name.substring(0, extraModJar.name.length() - ".jar".length())
+        modCompileOnly "libs_compileOnly:$basename:"
+    }
+    if (!dataGen) {
+        for (extraModJar in fileTree(dir: '../libs_clientOnly', include: '*.jar')) {
+            def basename = extraModJar.name.substring(0, extraModJar.name.length() - ".jar".length())
+            modImplementation "libs_clientOnly:$basename:"
+        }
+    } else {
+        for (extraModJar in fileTree(dir: '../libs_clientOnly', include: '*.jar')) {
+            def basename = extraModJar.name.substring(0, extraModJar.name.length() - ".jar".length())
+            modCompileOnly "libs_clientOnly:$basename:"
+        }
+    }
+
+    compileOnly(annotationProcessor("io.github.llamalad7:mixinextras-common:0.5.0"))
+    implementation(jarJar("io.github.llamalad7:mixinextras-forge:0.5.0"))
+
+    implementation "org.jetbrains:annotations:17.0.0"
+}
+
+mixin {
+    add sourceSets.main, "${mod_id}.refmap.json"
+    config "${mod_id}.mixins.json"
+}
+
+dependencies {
+    annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
+}
+
+jar {
+    manifest.attributes([
+            "MixinConfigs": "${mod_id}.mixins.json"
+    ])
+}
+
+var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
+    var replaceProperties = [
+            minecraft_version      : minecraft_version,
+            minecraft_version_range: minecraft_version_range,
+            forge_version          : forge_version,
+            forge_version_range    : forge_version_range,
+            loader_version_range   : loader_version_range,
+            mod_id                 : mod_id,
+            mod_name               : mod_name,
+            mod_license            : mod_license,
+            mod_version            : mod_version,
+            mod_authors            : mod_authors,
+            mod_description        : mod_description
+    ]
+    inputs.properties replaceProperties
+    expand replaceProperties
+    from "src/main/templates"
+    into "build/generated/sources/modMetadata"
+}
+
+sourceSets.main.resources {
+    srcDir 'src/generated/resources'
+    exclude 'contentpacks/probe/**'
+    exclude '**/jsconfig.json'
+}
+
+sourceSets.main.resources.srcDir generateModMetadata
+legacyForge.ideSyncTask generateModMetadata
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

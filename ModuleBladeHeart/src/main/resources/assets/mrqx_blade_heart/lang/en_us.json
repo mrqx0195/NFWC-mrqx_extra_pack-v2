@@ -1,0 +1,26 @@
+{
+  "_comment.base": "—————————— 基础信息 ——————————",
+
+  "_comment.item": "—————————— 物品 ——————————",
+
+  "_comment.item.slashblade": "—————————— 拔刀剑 ——————————",
+  "item.mrqx_blade_heart.true_yamato": "「阎魔刀」",
+
+  "_comment.item.organ": "—————————— 器官 ——————————",
+
+  "_comment.item.other": "—————————— 杂项物品 ——————————",
+  "item.mrqx_blade_heart.slashblade_filter": "拔刀过滤器",
+  "item.mrqx_blade_heart.slashblade_filter.help_text": "<Property> <Operator> <Value> ; <Property2> <Operator2> <Value2> ; ...\nProperties: name, proud_soul, kill, refine, enchantment(<id>:<lvl>), type",
+
+  "_comment.item.tag": "—————————— 物品标签 ——————————",
+
+  "_comment.item.hover": "—————————— 悬浮提示 ——————————",
+
+  "_comment.item.hover.other": "—————————— 其他提示 ——————————",
+
+  "_comment.titles": "—————————— 头衔 ——————————",
+
+  "_comment.override": "—————————— 覆写 ——————————",
+  "item.last_smith.yamato_neo": "「阎魔刀」·影打",
+  "adv.slashblade.judgement_cut_just": "剑技      -完美次元斩-"
+}

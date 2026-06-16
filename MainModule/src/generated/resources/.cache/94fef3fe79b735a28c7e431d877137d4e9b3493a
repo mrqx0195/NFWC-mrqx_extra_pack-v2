@@ -1,0 +1,23 @@
+// 1.20.1	2026-06-16T17:29:46.1892693	Tags for minecraft:item mod id mrqx_extra_pack
+17f69414ea49626a135ab347b2e0cf6664029c28 data/chestcavity/tags/items/chest_opener.json
+816daf7d7901947ad86442b8b6a8204ca21f138d data/kubejs/tags/items/appendix.json
+d3f9f1bc4985339e84bad87ff9b3820f188cb461 data/kubejs/tags/items/bone.json
+4ae6797318495c3f34eb5c379531394d2f073e8e data/kubejs/tags/items/evolution.json
+a352dff7cfc3ab4a02ecae3190965ac1da547845 data/kubejs/tags/items/food.json
+13ba61e2e4cb764e7398ac20e8aac47f2ada5f5a data/kubejs/tags/items/heart.json
+c06ed568746e4db0d8efdcffec95693bc202bdb2 data/kubejs/tags/items/infected.json
+9104d2abda5c36317f147e1b253040b26876ab3e data/kubejs/tags/items/intestine.json
+4508276c0e771ffbe63b3428838169e2a876300a data/kubejs/tags/items/kidney.json
+a93428e699dbe013500278ea794c0ba980d24862 data/kubejs/tags/items/legend.json
+929d44546e28702216f994247f22ea8920a87790 data/kubejs/tags/items/liver.json
+2781b1318ed2fe53db760b6ab52c0b9d285a3dc7 data/kubejs/tags/items/lung.json
+a3a44676e0610028cf385e1db2481a3204a301f4 data/kubejs/tags/items/magic.json
+b3e44d73492c89043e3b18d6464d11fd1c4a77ee data/kubejs/tags/items/muscle.json
+8aa1351998a8128fde6ef546fc011c978d36d7c9 data/kubejs/tags/items/relic.json
+f53825fa58c1d7bdf0bcd808e147a24962bb686d data/kubejs/tags/items/spine.json
+c2ca47a8adc68bc6a63221474512e267ad5045ce data/kubejs/tags/items/spleen.json
+c745b3062d0b1797f6d32ecfd26b49b1f2d386fa data/kubejs/tags/items/stomach.json
+ce3b2a8c427e1da5db4ceaf251f91d38a24c9abe data/mrqx_extra_pack/tags/items/culture.json
+9e86686188212447ffdd19a5b8bb1a1c4f8b6335 data/mrqx_extra_pack/tags/items/divine_pen.json
+293ee5f4ef962fd461b4328626479a7322864c67 data/mrqx_extra_pack/tags/items/paper.json
+6af82e9487fffc6f98cc9ef088da0d33163a78c2 data/mrqx_extra_pack/tags/items/pen.json

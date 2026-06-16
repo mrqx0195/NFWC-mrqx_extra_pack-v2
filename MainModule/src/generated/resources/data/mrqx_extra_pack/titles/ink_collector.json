@@ -1,0 +1,9 @@
+{
+  "type": "advancement",
+  "defaultDisplay": "titles.mrqx_extra_pack.ink_collector.defaultDisplay",
+  "flavorText": "titles.mrqx_extra_pack.ink_collector.flavorText",
+  "id": "mrqx_extra_pack:ink_collector",
+  "isPrefix": true,
+  "rarity": "epic",
+  "variantDisplay": "titles.mrqx_extra_pack.ink_collector.variantDisplay"
+}

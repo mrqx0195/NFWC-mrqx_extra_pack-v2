@@ -1,0 +1,19 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "minecraft:ink_sac"
+    },
+    {
+      "amount": 100,
+      "fluid": "irons_spellbooks:common_ink",
+      "nbt": {}
+    }
+  ],
+  "results": [
+    {
+      "amount": 200,
+      "fluid": "irons_spellbooks:common_ink"
+    }
+  ]
+}

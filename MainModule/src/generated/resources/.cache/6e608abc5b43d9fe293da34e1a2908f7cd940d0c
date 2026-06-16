@@ -1,0 +1,8 @@
+// 1.20.1	2026-05-06T23:29:53.1841426	Tags for minecraft:damage_type mod id mrqx_extra_pack
+7bef363b4cb67ebff0b334f304ed38e6d070ee2d data/minecraft/tags/damage_type/always_hurts_ender_dragons.json
+6725eb2e03984b95b6f3099253da95c86fce2256 data/minecraft/tags/damage_type/bypasses_armor.json
+6725eb2e03984b95b6f3099253da95c86fce2256 data/minecraft/tags/damage_type/bypasses_cooldown.json
+6725eb2e03984b95b6f3099253da95c86fce2256 data/minecraft/tags/damage_type/bypasses_effects.json
+6725eb2e03984b95b6f3099253da95c86fce2256 data/minecraft/tags/damage_type/bypasses_enchantments.json
+6725eb2e03984b95b6f3099253da95c86fce2256 data/minecraft/tags/damage_type/bypasses_resistance.json
+7bef363b4cb67ebff0b334f304ed38e6d070ee2d data/minecraft/tags/damage_type/bypasses_shield.json

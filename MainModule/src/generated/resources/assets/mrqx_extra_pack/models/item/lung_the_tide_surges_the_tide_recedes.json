@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mrqx_extra_pack:item/organs/seaborn/lung_the_tide_surges_the_tide_recedes"
+  }
+}

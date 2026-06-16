@@ -1,0 +1,15 @@
+{
+  "compatibilityLevel": "JAVA_17",
+  "minVersion": "0.8",
+  "mixins": [
+    "AccessorComboState",
+    "AccessorVmdAnimation"
+  ],
+  "package": "net.mrqx.nfwc.mrqxextrapack.bladeheart.mixin",
+  "refmap": "mrqx_blade_heart.refmap.json",
+  "required": true,
+  "client": [
+    "MixinLayerMainBlade",
+    "MixinPressInspectKeyHandler"
+  ]
+}

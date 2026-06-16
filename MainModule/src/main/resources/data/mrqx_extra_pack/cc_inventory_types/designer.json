@@ -1,0 +1,66 @@
+{
+    "slotDefinitions": [
+        {"x": 78, "y": 26, "type": "container_slot"},
+        {"x": 96, "y": 26, "type": "container_slot"},
+        {"x": 114, "y": 26, "type": "container_slot"},
+        {"x": 132, "y": 26, "type": "container_slot"},
+        {"x": 150, "y": 26, "type": "container_slot"},
+        {"x": 168, "y": 26, "type": "container_slot"},
+        {"x": 78, "y": 44, "type": "container_slot"},
+        {"x": 96, "y": 44, "type": "container_slot"},
+        {"x": 114, "y": 44, "type": "container_slot"},
+        {"x": 132, "y": 44, "type": "container_slot"},
+        {"x": 150, "y": 44, "type": "container_slot"},
+        {"x": 168, "y": 44, "type": "container_slot"},
+        {"x": 78, "y": 62, "type": "container_slot"},
+        {"x": 96, "y": 62, "type": "container_slot"},
+        {"x": 114, "y": 62, "type": "container_slot"},
+        {"x": 132, "y": 62, "type": "container_slot"},
+        {"x": 150, "y": 62, "type": "container_slot"},
+        {"x": 168, "y": 62, "type": "container_slot"},
+        {"x": 78, "y": 80, "type": "container_slot"},
+        {"x": 96, "y": 80, "type": "container_slot"},
+        {"x": 114, "y": 80, "type": "container_slot"},
+        {"x": 132, "y": 80, "type": "container_slot"},
+        {"x": 150, "y": 80, "type": "container_slot"},
+        {"x": 168, "y": 80, "type": "container_slot"},
+        {"x": 78, "y": 98, "type": "container_slot"},
+        {"x": 96, "y": 98, "type": "container_slot"},
+        {"x": 114, "y": 98, "type": "container_slot"},
+        {"x": 132, "y": 98, "type": "container_slot"},
+        {"x": 150, "y": 98, "type": "container_slot"},
+        {"x": 168, "y": 98, "type": "container_slot"},
+        {"x": 78, "y": 116, "type": "container_slot"},
+        {"x": 96, "y": 116, "type": "container_slot"},
+        {"x": 114, "y": 116, "type": "container_slot"},
+        {"x": 132, "y": 116, "type": "container_slot"},
+        {"x": 150, "y": 116, "type": "container_slot"},
+        {"x": 168, "y": 116, "type": "container_slot"},
+        {"x": 22, "y": 51},
+        {"x": 42, "y": 51},
+        {"x": 22, "y": 71},
+        {"x": 42, "y": 71},
+        {"x": 22, "y": 91},
+        {"x": 42, "y": 91},
+        {"x": 223, "y": 18, "type": "mrqx_extra_pack:pen_slot"}
+    ],
+    "backgroundTexture": "mrqx_extra_pack:textures/gui/chest_cavity/paper.png",
+    "titlePosition": {
+        "x": 0,
+        "y": 24,
+        "hide": true
+    },
+    "backgroundSize": {
+        "x": 256,
+        "y": 256
+    },
+    "playerInventoryPosition": {
+        "x": 40,
+        "y": 73
+    },
+    "inventoryLabelPosition": {
+        "x": 10,
+        "y": -16,
+        "hide": true
+    }
+}

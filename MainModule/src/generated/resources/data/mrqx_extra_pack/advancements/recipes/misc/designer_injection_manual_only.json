@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_divine_pen": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mrqx_extra_pack:divine_pen"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "mrqx_extra_pack:designer_injection_manual_only"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_divine_pen",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "mrqx_extra_pack:designer_injection_manual_only"
+    ]
+  },
+  "sends_telemetry_event": false
+}

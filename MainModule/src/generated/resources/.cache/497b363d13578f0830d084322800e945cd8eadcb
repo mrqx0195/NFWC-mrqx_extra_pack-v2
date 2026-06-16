@@ -1,0 +1,7 @@
+// 1.20.1	2026-06-11T02:38:37.820745	Tags for minecraft:block mod id mrqx_extra_pack
+aba60b0a46629977626424c9a2bdeda8474dd08a data/minecraft/tags/blocks/inside_step_sound_blocks.json
+aba60b0a46629977626424c9a2bdeda8474dd08a data/minecraft/tags/blocks/mineable/axe.json
+dd2fffb5224606d45dbb25992a6214ded11c6b73 data/minecraft/tags/blocks/mineable/pickaxe.json
+dd2fffb5224606d45dbb25992a6214ded11c6b73 data/minecraft/tags/blocks/needs_diamond_tool.json
+aba60b0a46629977626424c9a2bdeda8474dd08a data/minecraft/tags/blocks/replaceable_by_trees.json
+aba60b0a46629977626424c9a2bdeda8474dd08a data/minecraft/tags/blocks/sword_efficient.json

@@ -1,0 +1,97 @@
+plugins {
+    id 'net.neoforged.moddev.legacyforge' version '2.0.91'
+}
+
+repositories.clear()
+repositories {
+    // Mirror Maven
+    maven {
+        url = "https://neoforged.forgecdn.net/releases"
+    }
+    maven {
+        url = "https://neoforged.forgecdn.net/mojang-meta"
+    }
+
+    maven {
+        url = "https://maven.minecraftforge.net/"
+    }
+    maven {
+        url = "https://libraries.minecraft.net/"
+    }
+
+    mavenLocal()
+
+    maven {
+        url = "https://api.modrinth.com/maven"
+        content {
+            includeGroup "maven.modrinth"
+        }
+    }
+    maven {
+        name = "ModMaven"
+        url = "https://modmaven.dev"
+    }
+
+    flatDir {
+        dir '../libs'
+        dir '../libs/blade_heart'
+        dir '../libs_clientOnly'
+        dir '../libs_runtimeOnly'
+        dir '../libs_compileOnly'
+    }
+}
+
+legacyForge {
+    version = project.minecraft_version + '-' + project.forge_version
+
+    parchment {
+        mappingsVersion = project.parchment_mappings_version
+        minecraftVersion = project.parchment_minecraft_version
+    }
+
+    runs {
+        client {
+            client()
+            systemProperty 'forge.enabledGameTestNamespaces', project.mod_id
+            if (project.hasProperty('mc_uuid')) {
+                programArguments.addAll '--uuid', project.getProperty('mc_uuid')
+            }
+            if (project.hasProperty('mc_username')) {
+                programArguments.addAll '--username', project.getProperty('mc_username')
+            }
+            if (project.hasProperty('mc_accessToken')) {
+                programArguments.addAll '--accessToken', project.getProperty('mc_accessToken')
+            }
+        }
+
+        server {
+            server()
+            programArgument '--nogui'
+            systemProperty 'forge.enabledGameTestNamespaces', project.mod_id
+        }
+
+        gameTestServer {
+            type = "gameTestServer"
+            systemProperty 'forge.enabledGameTestNamespaces', project.mod_id
+        }
+
+        configureEach {
+            gameDirectory = project.file('../run')
+            systemProperty 'forge.logging.markers', 'REGISTRIES'
+            logLevel = org.slf4j.event.Level.DEBUG
+
+            systemProperty 'forge.logging.console.level', 'info'
+            systemProperty 'mixin.debug.export', 'true'
+        }
+    }
+}
+
+dependencies {
+    implementation(project(":MainModule"))
+    rootProject.subprojects.each {
+        if (it.name != "MainModule" && it.name != project.name) {
+            implementation(project(it.path))
+        }
+    }
+    modRuntimeOnly "maven.modrinth:curtain:4gKjMbeX"
+}

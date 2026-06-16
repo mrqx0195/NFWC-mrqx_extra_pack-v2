@@ -1,0 +1,12 @@
+.gradle
+.idea
+build
+docs
+logs
+run
+
+libs
+libs_clientOnly
+libs_compileOnly
+libs_discarded
+libs_runtimeOnly

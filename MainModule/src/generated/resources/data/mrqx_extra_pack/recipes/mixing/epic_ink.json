@@ -1,0 +1,25 @@
+{
+  "type": "create:mixing",
+  "heatRequirement": "superheated",
+  "ingredients": [
+    {
+      "item": "minecraft:amethyst_cluster"
+    },
+    {
+      "amount": 125,
+      "fluid": "kubejs:molten_rose_quartz",
+      "nbt": {}
+    },
+    {
+      "amount": 250,
+      "fluid": "irons_spellbooks:rare_ink",
+      "nbt": {}
+    }
+  ],
+  "results": [
+    {
+      "amount": 250,
+      "fluid": "irons_spellbooks:epic_ink"
+    }
+  ]
+}

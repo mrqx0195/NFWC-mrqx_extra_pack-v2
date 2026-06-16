@@ -1,0 +1,108 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "mrqx_extra_pack:compressed_biscuit"
+  },
+  "loops": 8,
+  "results": [
+    {
+      "chance": 0.1,
+      "item": "mrqx_extra_pack:golden_compressed_biscuit"
+    },
+    {
+      "chance": 0.9,
+      "item": "mrqx_extra_pack:compressed_biscuit"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "mrqx_extra_pack:incomplete_golden_compressed_biscuit"
+        },
+        {
+          "amount": 125,
+          "fluid": "kubejs:molten_gold_fluid",
+          "nbt": {}
+        }
+      ],
+      "results": [
+        {
+          "item": "mrqx_extra_pack:incomplete_golden_compressed_biscuit"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "mrqx_extra_pack:incomplete_golden_compressed_biscuit"
+        }
+      ],
+      "results": [
+        {
+          "item": "mrqx_extra_pack:incomplete_golden_compressed_biscuit"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "mrqx_extra_pack:incomplete_golden_compressed_biscuit"
+        }
+      ],
+      "results": [
+        {
+          "item": "mrqx_extra_pack:incomplete_golden_compressed_biscuit"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "mrqx_extra_pack:incomplete_golden_compressed_biscuit"
+        },
+        {
+          "tag": "forge:nuggets/gold"
+        }
+      ],
+      "results": [
+        {
+          "item": "mrqx_extra_pack:incomplete_golden_compressed_biscuit"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "mrqx_extra_pack:incomplete_golden_compressed_biscuit"
+        }
+      ],
+      "results": [
+        {
+          "item": "mrqx_extra_pack:incomplete_golden_compressed_biscuit"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "mrqx_extra_pack:incomplete_golden_compressed_biscuit"
+        }
+      ],
+      "results": [
+        {
+          "item": "mrqx_extra_pack:incomplete_golden_compressed_biscuit"
+        }
+      ]
+    }
+  ],
+  "transitionalItem": {
+    "item": "mrqx_extra_pack:incomplete_golden_compressed_biscuit"
+  }
+}

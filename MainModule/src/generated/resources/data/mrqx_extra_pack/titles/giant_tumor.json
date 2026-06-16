@@ -1,0 +1,9 @@
+{
+  "type": "advancement",
+  "defaultDisplay": "titles.mrqx_extra_pack.giant_tumor.defaultDisplay",
+  "flavorText": "titles.mrqx_extra_pack.giant_tumor.flavorText",
+  "id": "mrqx_extra_pack:giant_tumor",
+  "isPrefix": true,
+  "rarity": "uncommon",
+  "variantDisplay": "titles.mrqx_extra_pack.giant_tumor.variantDisplay"
+}

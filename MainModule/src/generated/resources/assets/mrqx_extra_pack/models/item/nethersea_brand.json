@@ -1,0 +1,104 @@
+{
+  "parent": "minecraft:item/generated",
+  "overrides": [
+    {
+      "model": "mrqx_extra_pack:item/nethersea_brands/nethersea_brand_0",
+      "predicate": {
+        "mrqx_extra_pack:type": 0.0
+      }
+    },
+    {
+      "model": "mrqx_extra_pack:item/nethersea_brands/nethersea_brand_1",
+      "predicate": {
+        "mrqx_extra_pack:type": 1.0
+      }
+    },
+    {
+      "model": "mrqx_extra_pack:item/nethersea_brands/nethersea_brand_2",
+      "predicate": {
+        "mrqx_extra_pack:type": 2.0
+      }
+    },
+    {
+      "model": "mrqx_extra_pack:item/nethersea_brands/nethersea_brand_3",
+      "predicate": {
+        "mrqx_extra_pack:type": 3.0
+      }
+    },
+    {
+      "model": "mrqx_extra_pack:item/nethersea_brands/nethersea_brand_4",
+      "predicate": {
+        "mrqx_extra_pack:type": 4.0
+      }
+    },
+    {
+      "model": "mrqx_extra_pack:item/nethersea_brands/nethersea_brand_5",
+      "predicate": {
+        "mrqx_extra_pack:type": 5.0
+      }
+    },
+    {
+      "model": "mrqx_extra_pack:item/nethersea_brands/nethersea_brand_6",
+      "predicate": {
+        "mrqx_extra_pack:type": 6.0
+      }
+    },
+    {
+      "model": "mrqx_extra_pack:item/nethersea_brands/nethersea_brand_7",
+      "predicate": {
+        "mrqx_extra_pack:type": 7.0
+      }
+    },
+    {
+      "model": "mrqx_extra_pack:item/nethersea_brands/nethersea_brand_8",
+      "predicate": {
+        "mrqx_extra_pack:type": 8.0
+      }
+    },
+    {
+      "model": "mrqx_extra_pack:item/nethersea_brands/nethersea_brand_9",
+      "predicate": {
+        "mrqx_extra_pack:type": 9.0
+      }
+    },
+    {
+      "model": "mrqx_extra_pack:item/nethersea_brands/nethersea_brand_10",
+      "predicate": {
+        "mrqx_extra_pack:type": 10.0
+      }
+    },
+    {
+      "model": "mrqx_extra_pack:item/nethersea_brands/nethersea_brand_11",
+      "predicate": {
+        "mrqx_extra_pack:type": 11.0
+      }
+    },
+    {
+      "model": "mrqx_extra_pack:item/nethersea_brands/nethersea_brand_12",
+      "predicate": {
+        "mrqx_extra_pack:type": 12.0
+      }
+    },
+    {
+      "model": "mrqx_extra_pack:item/nethersea_brands/nethersea_brand_13",
+      "predicate": {
+        "mrqx_extra_pack:type": 13.0
+      }
+    },
+    {
+      "model": "mrqx_extra_pack:item/nethersea_brands/nethersea_brand_14",
+      "predicate": {
+        "mrqx_extra_pack:type": 14.0
+      }
+    },
+    {
+      "model": "mrqx_extra_pack:item/nethersea_brands/nethersea_brand_15",
+      "predicate": {
+        "mrqx_extra_pack:type": 15.0
+      }
+    }
+  ],
+  "textures": {
+    "layer0": "mrqx_extra_pack:block/nethersea_brands/nethersea_brand_0"
+  }
+}

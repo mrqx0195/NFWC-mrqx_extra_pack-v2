@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_air_essence": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ars_nouveau:air_essence"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "mrqx_extra_pack:quill_pen"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_air_essence",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "mrqx_extra_pack:quill_pen"
+    ]
+  },
+  "sends_telemetry_event": false
+}

@@ -1,0 +1,21 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "mrqx_extra_pack:heart_paper_written"
+    },
+    {
+      "amount": 1000,
+      "fluid": "create:potion",
+      "nbt": {
+        "Bottle": "REGULAR",
+        "Potion": "minecraft:long_invisibility"
+      }
+    }
+  ],
+  "results": [
+    {
+      "item": "mrqx_extra_pack:paper_ink"
+    }
+  ]
+}
